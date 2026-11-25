@@ -74,7 +74,7 @@ describe( 'ext.relatedArticles.readMore.bootstrap', () => {
 		expect( fireSpy ).toHaveBeenCalledWith( EVENT_NAME );
 	} );
 
-	it( 'renders cards that fire hooks when clicked', () => {
+	it( 'renders cards that fire hooks only when links are clicked', () => {
 		const element = document.createElement( 'div' );
 		const EVENT_NAME = 'testEvent';
 		render( [
